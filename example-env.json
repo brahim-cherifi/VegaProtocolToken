@@ -1,0 +1,132 @@
+{
+  "deployment": {
+    "networks": {
+      "base": {
+        "chainId": 8453,
+        "rpcUrl": "https://mainnet.base.org",
+        "explorer": "https://basescan.org",
+        "nativeCurrency": "ETH"
+      },
+      "base-sepolia": {
+        "chainId": 84531,
+        "rpcUrl": "https://sepolia.base.org",
+        "explorer": "https://sepolia.basescan.org",
+        "nativeCurrency": "ETH"
+      },
+      "bsc": {
+        "chainId": 56,
+        "rpcUrl": "https://bsc-dataseed.binance.org/",
+        "explorer": "https://bscscan.com",
+        "nativeCurrency": "BNB"
+      },
+      "bsc-testnet": {
+        "chainId": 97,
+        "rpcUrl": "https://data-seed-prebsc-1-s1.binance.org:8545/",
+        "explorer": "https://testnet.bscscan.com",
+        "nativeCurrency": "BNB"
+      }
+    }
+  },
+  "token": {
+    "name": "MyBuyOnlyToken",
+    "symbol": "MBOT",
+    "decimals": 18,
+    "totalSupply": "1000000000",
+    "distribution": {
+      "presale": 20,
+      "liquidity": 20,
+      "vesting": 30,
+      "treasury": 15,
+      "team": 10,
+      "marketing": 5
+    }
+  },
+  "fees": {
+    "buyFee": 300,
+    "sellFee": 500,
+    "maxFee": 2000,
+    "denominator": 10000,
+    "distribution": {
+      "treasury": 5000,
+      "buyback": 3000,
+      "burn": 2000
+    }
+  },
+  "antiBot": {
+    "enabled": true,
+    "duration": 3,
+    "maxGasPrice": "200000000000",
+    "cooldownTime": 30,
+    "maxTxPerBlock": 1,
+    "maxTxPercent": 100,
+    "maxWalletPercent": 200
+  },
+  "presale": {
+    "hardCap": "100",
+    "softCap": "50",
+    "minContribution": "0.1",
+    "maxContribution": "5",
+    "tokenPrice": "0.001",
+    "duration": 604800,
+    "vestingPercent": 0
+  },
+  "vesting": {
+    "team": {
+      "amount": "100000000",
+      "cliff": 15552000,
+      "duration": 31536000,
+      "revocable": true
+    },
+    "advisors": {
+      "amount": "50000000",
+      "cliff": 7776000,
+      "duration": 31536000,
+      "revocable": true
+    },
+    "investors": {
+      "amount": "150000000",
+      "cliff": 2592000,
+      "duration": 15552000,
+      "revocable": false
+    }
+  },
+  "liquidity": {
+    "uniswapV3": {
+      "fee": 3000,
+      "tickSpacing": 60,
+      "rangePercent": 5,
+      "initialTokenAmount": "100000000",
+      "initialEthAmount": "10"
+    },
+    "dodo": {
+      "lpFeeRate": "3000000000000000",
+      "mtFeeRate": "1000000000000000",
+      "k": "100000000000000000",
+      "i": "1000000000000000"
+    }
+  },
+  "addresses": {
+    "owner": "0x0000000000000000000000000000000000000000",
+    "treasury": "0x0000000000000000000000000000000000000000",
+    "buyback": "0x0000000000000000000000000000000000000000",
+    "marketing": "0x0000000000000000000000000000000000000000",
+    "team": "0x0000000000000000000000000000000000000000"
+  },
+  "governance": {
+    "timelockDelay": 172800,
+    "proposalThreshold": "1000000",
+    "quorumVotes": "40000000",
+    "votingPeriod": 259200,
+    "votingDelay": 86400,
+    "requiredVotes": 2
+  },
+  "security": {
+    "maxSupply": "1000000000",
+    "burnEnabled": true,
+    "pausable": true,
+    "blacklistEnabled": true,
+    "whitelistEnabled": true,
+    "snapshotEnabled": true,
+    "permitEnabled": true
+  }
+}

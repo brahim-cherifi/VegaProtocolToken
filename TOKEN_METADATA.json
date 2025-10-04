@@ -1,0 +1,77 @@
+{
+  "name": "VEGA Protocol Token",
+  "symbol": "VEGA",
+  "decimals": 18,
+  "totalSupply": "1000000000000000000000000000",
+  "totalSupplyFormatted": "1,000,000,000 VEGA",
+  "description": "VEGA Protocole Token is an advanced ERC-20 token with anti-bot protection, and comprehensive governance features.",
+  "website": "https://www.vega-dev.com",
+  "email": "brahim@vega-dev.com",
+  "logo": "./VEGA-Protocol-Token-Logo.png",
+  "social": {
+    "website": "https://www.vega-dev.com",
+    "email": "brahim@vega-dev.com"
+  },
+  "contracts": {
+    "base": {
+      "chainId": 8453,
+      "address": "TO_BE_DEPLOYED"
+    },
+    "bsc": {
+      "chainId": 56,
+      "address": "TO_BE_DEPLOYED"
+    }
+  },
+  "owner": {
+    "address": "0x232a3f981F3347a9DCCd446c81CEc1d6B120AAF6",
+    "role": "Full control, fee recipient, can sell tokens"
+  },
+  "tokenomics": {
+    "distribution": {
+      "owner": "50%",
+      "presale": "20%",
+      "vesting": "30%"
+    },
+    "fees": {
+      "buyFee": "3%",
+      "sellFee": "5%",
+      "recipient": "0x232a3f981F3347a9DCCd446c81CEc1d6B120AAF6"
+    },
+    "limits": {
+      "maxTransaction": "15% of total supply (150,000,000 VEGA)",
+      "maxWallet": "20% of total supply (200,000,000 VEGA)"
+    }
+  },
+  "features": [
+    "Buy-Only Mechanism (Selling disabled by default)",
+    "Anti-Bot Protection",
+    "Anti-Sniper Measures",
+    "48-Hour Timelock for Critical Functions",
+    "Fee Distribution System",
+    "Whitelist/Blacklist Management",
+    "Emergency Pause Function",
+    "Governance Voting (ERC20Votes)",
+    "Token Vesting",
+    "Presale with Whitelist"
+  ],
+  "security": {
+    "antiBot": {
+      "enabled": true,
+      "cooldown": "30 seconds",
+      "maxTxPerBlock": 1,
+      "maxGasPrice": "200 gwei"
+    },
+    "timelock": {
+      "delay": "48 hours",
+      "purpose": "Protects critical functions"
+    }
+  },
+  "deployment": {
+    "compiler": "0.8.20",
+    "optimizer": true,
+    "runs": 200,
+    "license": "MIT",
+    "verificationStatus": "Pending"
+  },
+  "disclaimer": "This token implements buy-only mechanics that prevent selling initially. The owner has special privileges including the ability to sell tokens and receive all transaction fees. Full disclosure to users is required before purchase."
+}
